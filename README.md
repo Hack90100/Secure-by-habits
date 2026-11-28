@@ -37,10 +37,10 @@ Une bibliothèque en croissance, enrichie régulièrement.
 
 ## 🚀 Start here / Par où commencer
 
-1. 🔐 **Account security basics** / *Bases de la sécurité des comptes*
-2. 🗝️ **Password manager (local KeePass)** / *Gestionnaire de mots de passe local* → [EN](EN/guides/password-manager-local.md)
-3. 🔑 **Hardware key (YubiKey)** / *Clé matérielle (YubiKey)*
-4. 🆘 **What to do if you're compromised** / *Que faire en cas de compromission*
+1. 🔐 **Account security basics** / *Bases de la sécurité des comptes*  → [EN](EN/docs/account-security.md) [FR](FR/docs/secure-comptes.md)
+2. 🗝️ **Password manager (local KeePass)** / *Gestionnaire de mots de passe local* → [EN](EN/guides/password-manager-local.md) [FR](FR/guides/gestionnaire-mots-de-passes-local.md)
+3. 🔑 **Hardware key (YubiKey)** / *Clé matérielle (YubiKey)* → [EN](EN/guides/yubikey-hardware-key.md) [FR](FR/guides/cle-materielle-yubikey.md)
+4. 🆘 **What to do if you're compromised** / *Que faire en cas de compromission* → [EN](EN/procedures/lockdown-one-account.md) [FR](FR/procedures/blindage-compte.md)
 
 ---
 
