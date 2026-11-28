@@ -1,0 +1,15 @@
+# Déchets d'OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Restes d'éditeur
+*.swp
+*~
+
+# Brouillons locaux qui ne doivent jamais être publiés
+notes*.txt
+discussions*.txt
+*.ovpn
+*.key
+*.conf

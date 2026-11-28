@@ -1,0 +1,20 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor leftovers
+*.swp
+*~
+
+# Local drafts that must never be published
+notes*.txt
+discussions*.txt
+*.ovpn
+*.key
+*.conf
+*.kdbx
+*.kdb
+*.key
+*.pem
+.env
