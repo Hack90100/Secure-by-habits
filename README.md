@@ -78,7 +78,7 @@ Une bibliothèque en croissance, enrichie régulièrement.
 🇬🇧 **Don't hesitate to ask!** If something isn't clear, if you need help applying a guide,
 or if you just want to know where to start, you can reach me:
 
-- 📧 **Email:** `trust-client-privacy-1 [at] proton [dot] me`
+- 📧 **Email:** `trust-client-privacy-1@proton.me`
 - 💡 **On GitHub:** open an [Issue](https://github.com/Hack90100/secure-by-habit/issues)
   so others can benefit from the answer too
 - 🗨️ **Community:** [Discussions](https://github.com/Hack90100/secure-by-habit/discussions)
@@ -88,7 +88,7 @@ No question is too basic. Everyone starts somewhere. 🙂
 🇫🇷 **N'hésitez pas à poser vos questions !** Si un point n'est pas clair, si vous avez besoin
 d'aide pour appliquer un guide, ou si vous ne savez pas par où commencer, vous pouvez me contacter :
 
-- 📧 **E-mail :** `trust-client-privacy-1 [at] proton [point] me`
+- 📧 **E-mail :** `trust-client-privacy-1@proton.me`
 - 💡 **Sur GitHub :** ouvrez une [Issue](https://github.com/Hack90100/secure-by-habit/issues)
   pour que d'autres profitent aussi de la réponse
 - 🗨️ **Communauté :** [Discussions](https://github.com/Hack90100/secure-by-habit/discussions)
@@ -174,7 +174,7 @@ Toute mission payante ne commence qu'après un devis écrit et une charte de con
 
 ## 📧 Contact for support / Contact pour l'accompagnement
 
-📧 **Email / E-mail :** `trust-client-privacy-1 [at] proton [dot] me`
+📧 **Email / E-mail :** `trust-client-privacy-1@proton.me`
 
 🇬🇧 Tell me **who you are** (individual, association, small business), **what you need**, and
 roughly **how much time** you think it might take. If you're not sure, say so and we'll work it out.
