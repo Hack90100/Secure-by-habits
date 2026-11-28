@@ -1,4 +1,4 @@
-# 🛰️ secure-by-habit
+# 🛰️ Secure-by-habits
 
 > **Small daily actions, big protection.**
 > *La sécurité par l'habitude : de petits gestes quotidiens, une grande protection.*
