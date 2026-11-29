@@ -238,7 +238,7 @@ Ne les appliquez qu'aux appareils, réseaux et comptes **dont vous êtes propri�
 
 ## 📄 License / Licence
 
-Released under the [MIT License](LICENSE).
-*Publié sous [licence MIT](LICENSE) ([traduction française](LICENSE.fr.md)).*
+Released under the [MIT License](EN/LICENSE).
+*Publié sous [licence MIT](EN/LICENSE) ([traduction française](FR/LICENSE)).*
 
 © 2026 Hack90100
