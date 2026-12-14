@@ -79,9 +79,9 @@ Une bibliothèque en croissance, enrichie régulièrement.
 or if you just want to know where to start, you can reach me:
 
 - 📧 **Email:** `trust-client-privacy-1@proton.me`
-- 💡 **On GitHub:** open an [Issue](https://github.com/Hack90100/secure-by-habit/issues)
+- 💡 **On GitHub:** open an [Issue](https://github.com/Hack90100/Secure-by-habits/issues)
   so others can benefit from the answer too
-- 🗨️ **Community:** [Discussions](https://github.com/Hack90100/secure-by-habit/discussions)
+- 🗨️ **Community:** [Discussions](https://github.com/Hack90100/Secure-by-habits/discussions)
 
 No question is too basic. Everyone starts somewhere. 🙂
 
@@ -89,9 +89,9 @@ No question is too basic. Everyone starts somewhere. 🙂
 d'aide pour appliquer un guide, ou si vous ne savez pas par où commencer, vous pouvez me contacter :
 
 - 📧 **E-mail :** `trust-client-privacy-1@proton.me`
-- 💡 **Sur GitHub :** ouvrez une [Issue](https://github.com/Hack90100/secure-by-habit/issues)
+- 💡 **Sur GitHub :** ouvrez une [Issue](https://github.com/Hack90100/Secure-by-habits/issues)
   pour que d'autres profitent aussi de la réponse
-- 🗨️ **Communauté :** [Discussions](https://github.com/Hack90100/secure-by-habit/discussions)
+- 🗨️ **Communauté :** [Discussions](https://github.com/Hack90100/Secure-by-habits/discussions)
 
 Aucune question n'est trop simple. Tout le monde a commencé quelque part. 🙂
 
@@ -202,7 +202,7 @@ passe ou un paiement urgent, c'est une arnaque.
 
 ## 🤝 Contributing / Contribuer
 
-- 🐞 Found an error or outdated advice? **Open an [Issue](https://github.com/Hack90100/secure-by-habit/issues).**
+- 🐞 Found an error or outdated advice? **Open an [Issue](https://github.com/Hack90100/Secure-by-habits/issues).**
 - ✏️ Want to add, improve or translate a guide? **Open a pull request.**
 - 💡 Have a topic idea? Open an Issue or start a Discussion.
 
