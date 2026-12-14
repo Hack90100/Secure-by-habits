@@ -81,7 +81,6 @@ or if you just want to know where to start, you can reach me:
 - 📧 **Email:** `trust-client-privacy-1@proton.me`
 - 💡 **On GitHub:** open an [Issue](https://github.com/Hack90100/Secure-by-habits/issues)
   so others can benefit from the answer too
-- 🗨️ **Community:** [Discussions](https://github.com/Hack90100/Secure-by-habits/discussions)
 
 No question is too basic. Everyone starts somewhere. 🙂
 
@@ -91,8 +90,7 @@ d'aide pour appliquer un guide, ou si vous ne savez pas par où commencer, vous 
 - 📧 **E-mail :** `trust-client-privacy-1@proton.me`
 - 💡 **Sur GitHub :** ouvrez une [Issue](https://github.com/Hack90100/Secure-by-habits/issues)
   pour que d'autres profitent aussi de la réponse
-- 🗨️ **Communauté :** [Discussions](https://github.com/Hack90100/Secure-by-habits/discussions)
-
+  
 Aucune question n'est trop simple. Tout le monde a commencé quelque part. 🙂
 
 > 🔒 🇬🇧 **Never send passwords, recovery codes, private keys or 2FA codes**, even if you think you've
